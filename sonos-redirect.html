@@ -1,0 +1,5 @@
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const code = params.get("code");
+  window.location = "yourappscheme://oauth?code=" + encodeURIComponent(code);
+</script>
